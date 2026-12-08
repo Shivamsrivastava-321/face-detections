@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px;
+  text-align: center;
+}
+
+#camera {
+  width: 100%;
+  min-height: 200px;
+  background: #000;
+  border: 2px solid #334155;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+#status {
+  padding: 12px;
+  color: orange;
+  font-weight: bold;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}

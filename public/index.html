@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RTSP Camera Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Live Camera Monitoring</h1>
+    <p>CP PLUS IP Camera</p>
+    <p>IP Address: 192.168.29.115</p>
+
+    <div id="status">Connecting...</div>
+
+    <img
+      id="camera"
+      src="/api/camera/stream"
+      alt="Live Camera"
+    >
+
+    <p id="frameCount">Frames received: 0</p>
+
+    <button onclick="takeSnapshot()">
+      View Snapshot
+    </button>
+    <button onclick="reconnect()">
+      Reconnect Viewer
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
