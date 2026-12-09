@@ -1,46 +1,109 @@
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: #0f172a;
-  color: white;
-  font-family: Arial, sans-serif;
+    margin: 0;
+    background: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
 }
 
 .container {
-  max-width: 1100px;
-  margin: 40px auto;
-  padding: 25px;
-  text-align: center;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #94a3b8;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 20px 10px;
+}
+
+.stat-card span {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.stat-card h2 {
+    margin: 12px 0 0;
+    font-size: 22px;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background: #334155;
+    font-weight: bold;
+}
+
+.alert.safe {
+    background: #064e3b;
+    color: #86efac;
+}
+
+.alert.danger {
+    background: #7f1d1d;
+    color: #fecaca;
+}
+
+.alert.warning {
+    background: #713f12;
+    color: #fde68a;
 }
 
 #camera {
-  width: 100%;
-  min-height: 200px;
-  background: #000;
-  border: 2px solid #334155;
-  border-radius: 10px;
-  margin-top: 20px;
-}
-
-#status {
-  padding: 12px;
-  color: orange;
-  font-weight: bold;
+    width: 100%;
+    max-width: 960px;
+    min-height: 180px;
+    background: black;
+    border: 2px solid #334155;
+    border-radius: 10px;
 }
 
 button {
-  background: #2563eb;
-  color: white;
-  border: none;
-  padding: 12px 20px;
-  margin: 8px;
-  border-radius: 6px;
-  cursor: pointer;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    margin: 6px;
+    border-radius: 6px;
+    cursor: pointer;
 }
 
 button:hover {
-  background: #1d4ed8;
+    background: #1d4ed8;
+}
+
+.footer {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }

@@ -1,35 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RTSP Camera Monitoring</title>
-  <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Human Detection Monitoring</title>
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
-  <div class="container">
-    <h1>Live Camera Monitoring</h1>
-    <p>CP PLUS IP Camera</p>
-    <p>IP Address: 192.168.29.115</p>
 
-    <div id="status">Connecting...</div>
+    <div class="container">
 
-    <img
-      id="camera"
-      src="/api/camera/stream"
-      alt="Live Camera"
-    >
+        <h1>AI Human Detection Monitoring</h1>
 
-    <p id="frameCount">Frames received: 0</p>
+        <p class="subtitle">
+            CP PLUS Camera | YOLOv8m | Node.js
+        </p>
 
-    <button onclick="takeSnapshot()">
-      View Snapshot
-    </button>
-    <button onclick="reconnect()">
-      Reconnect Viewer
-    </button>
-  </div>
+        <div class="stats">
 
-  <script src="script.js"></script>
+            <div class="stat-card">
+                <span>Camera Status</span>
+                <h2 id="cameraStatus">Connecting...</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>AI Model</span>
+                <h2 id="modelStatus">Loading...</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Human Count</span>
+                <h2 id="humanCount">--</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Processing FPS</span>
+                <h2 id="fps">--</h2>
+            </div>
+
+        </div>
+
+        <div id="alertBox" class="alert">
+            Initializing human detection...
+        </div>
+
+        <img
+            id="camera"
+            src="/api/detection/stream"
+            alt="Live human detection stream"
+        >
+
+        <p id="inferenceTime">
+            Inference time: --
+        </p>
+
+        <div class="buttons">
+
+            <button onclick="takeSnapshot()">
+                View Detection Snapshot
+            </button>
+
+            <button onclick="reconnect()">
+                Reconnect Viewer
+            </button>
+
+        </div>
+
+        <p class="footer">
+            RTSP + FFmpeg + YOLOv8m ONNX + JavaScript
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
